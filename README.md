@@ -9,6 +9,7 @@ Projet de formation Claude Code pour l'equipe Allo Pneus.
 
 ```bash
 cd api
+cp .env.example .env   # then set APP_SECRET
 composer install
 php bin/console doctrine:migrations:migrate
 php bin/console doctrine:fixtures:load
