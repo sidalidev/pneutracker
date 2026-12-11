@@ -1,7 +1,7 @@
 # PneuTracker
 
 Application de gestion de rendez-vous pour un reseau de centres de montage pneus.
-Projet de formation Claude Code pour l'equipe Allo Pneus.
+Projet de formation Claude Code pour l'equipe d'un leader de la vente de pneus en ligne.
 
 ## Setup
 
